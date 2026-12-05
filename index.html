@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A quiet, nature-inspired entrance to the Wild Horizons animation showcase.">
+  <title>Wild Horizons | Welcome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="gate-page">
+  <div class="gate-background" aria-hidden="true"></div>
+  <div class="gate-shade" aria-hidden="true"></div>
+  <div class="ambient-glow glow-one" aria-hidden="true"></div>
+  <div class="ambient-glow glow-two" aria-hidden="true"></div>
+
+  <main class="gate-layout">
+    <a class="wordmark" href="index.html" aria-label="Wild Horizons home">
+      <span class="wordmark-mark">W</span>
+      <span>WILD HORIZONS</span>
+    </a>
+
+    <section class="gate-card" aria-labelledby="gate-title">
+      <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SPACE TO EXPLORE</p>
+      <h1 id="gate-title">Find your way<br><em>into the wild.</em></h1>
+      <p class="gate-description">A collection inspired by quiet trails, open skies, and the small details that make the natural world feel extraordinary.</p>
+
+      <form id="password-form" class="password-form">
+        <label for="password">ACCESS PASSWORD</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" placeholder="Enter the password" autocomplete="off" required>
+          <button class="visibility-toggle" id="toggle-password" type="button" aria-label="Show password" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.7"/></svg>
+          </button>
+        </div>
+        <p id="password-message" class="password-message" role="status" aria-live="polite"></p>
+        <button class="enter-button" type="submit"><span>Enter the showcase</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+      </form>
+      <p class="password-hint">Demo password: <strong>explore2026</strong></p>
+      <p class="gate-note"><span class="status-dot"></span> YOUR NEXT VIEW IS JUST A STEP AWAY</p>
+    </section>
+
+    <footer class="gate-footer">
+      <span>DESIGNED FOR THE CURIOUS</span>
+      <span>© 2026 WILD HORIZONS</span>
+    </footer>
+  </main>
+</body>
+</html>
